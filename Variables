@@ -1,0 +1,6 @@
+Variables
+A variable is a name given to a memory location in a program.
+
+name = "Tushar"
+age = 23
+price = 25.99

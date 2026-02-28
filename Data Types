@@ -1,0 +1,6 @@
+Data Types
+1. Integers +ve, -ve, 0 (25, -25, 0) int
+2. String "Hello" 'Hello' '''Hello'''
+3. Float 3.99 2.5 9.0
+4. Boolean 
+5. None
