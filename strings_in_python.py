@@ -3,6 +3,11 @@
 # str3 = """this is a string"""
 # str4 = '''this is a string'''
 
+# Strings are immutable in Python.
+# str = "hello"
+# print(str[0]) #h
+# str[0] = "y" #TypeError: 'str' object does not support item assignment
+
 "this is apnacollege's tutorial"
 'this is apnacollege"s tutorial'
 
