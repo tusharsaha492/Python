@@ -1,0 +1,19 @@
+# Conditional Statements
+# if-elif-else(SYNTAX)
+
+# if(condition):
+#   Statement1
+# elif(condition):
+#   Statement2
+# else:
+#   StatementN
+
+
+# --------------------------------------------------------------------------------------
+
+# Grade students based on marks 
+
+# marks >= 90, grade = "A"
+# 90 > marks >= 80, grade = "B"
+# 80 > marks >= 70, grade = "C"
+# 70 > marks, grade = "D"

@@ -1,0 +1,59 @@
+Strings
+String is data type that stores a sequence of characters. It is used to represent text data. In Python, strings are enclosed in either single quotes (' ') or double quotes (" ").
+
+Basic Opeations on Strings
+1. Concatenation: We can concatenate two or more strings using the + operator.
+"hello" + "world" -> "helloworld"
+
+2. Repetition: We can repeat a string multiple times using the * operator.
+"hello" * 3 -> "hellohellohello"
+
+3. length of str
+len(str)
+
+--------------------------------------------------------------------------------------
+Indexing
+A p n a _ C o l l e g  e
+0 1 2 3 4 5 6 7 8 9 10 11
+
+str = "Apna_College"
+str[0] is 'A', str[1] is 'p' ...
+
+str[0] = 'B' #not allowed
+
+--------------------------------------------------------------------------------------
+Slicing
+Accessing parts of a string
+
+str[starting_idx:ending_idx] #ending index is not included
+
+str = "ApnaCollege"
+str[1:4] is "pna"
+str[:4] is same as str[0:4]
+str[1:] is same as str[1:len(str)]
+
+
+--------------------------------------------------------------------------------------
+slicing
+Negative Index
+A	p	p	l	e
+-5	-4	-3	-2	-1
+
+str = "Apple"
+str[-3:-1] is "pl"
+str[-5:-2] is "App"
+
+--------------------------------------------------------------------------------------
+
+String Functions
+str = "I am a coder."
+
+str.endswith("er.") #returns true if string ends with substr
+
+str.capitalize() #capitalizes 1st char
+
+str.replace(old, new) #replaces all occurrences of old with new
+
+str.find(word) #returns 1st index of 1st occurrence
+
+str.count("am") #counts the occurrence of substr in string
