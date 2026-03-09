@@ -1,0 +1,38 @@
+Dictionary in Python
+Dictionaries are used to store data values in key:value pairs.
+They are unordered, mutable(changeable) & don't allow duplicate keys.
+
+dict = {
+  "name" : "Tushar",				"key":value
+  "cgpa" : 9.7,
+  "marks" : [98, 99, 95],
+}
+
+dict["name"], dict["cgpa"], dict["marks"]
+
+dict["key"] = "value" # to assign or add new
+-----------------------------------------------------------------------------------------------------------
+
+Nested Dictionaries
+student = {
+	"name": "Tushar",
+	"score" : {
+		"chem" : 98,
+		"phy" : 97,
+		"maths" : 95,
+	}
+}
+
+student["score"]["maths"]
+-----------------------------------------------------------------------------------------------------------
+
+Dictionary Methods
+myDict.keys() #returns all keys
+
+myDict.values() #returns all values
+
+myDict.items() #returns all (key,val) pairs as tuples
+
+myDict.get("key") # returns the key according to value
+
+myDict.update(newDict) #inserts the specified items to the Dictionary
