@@ -1,0 +1,67 @@
+# Functions in Python 
+# Block of statements that perform a specific task.
+
+# def func_name(param1, param2,..): # Function definition
+	# some work
+	# return value
+
+# func_name(arg1, arg2,..) #function call
+
+# def sum(a,b):
+#   s = a + b
+#   return s
+
+# def print_hello():
+#   print("hello")
+# output = print_hello()
+# print(output) # None
+
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+# Functions in Python
+
+# Built-in Functions						User defined Functions
+# print()
+# len()
+# type()
+# range()
+
+# print("apnacollege", end=" ") #sep = " "
+# print("tusharsaha") #end = "\n"
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+# Default Parameters
+# Assigning a default value to parameter, which is used when no argument is passed.
+
+# def cal_prod(a=1, b=2):
+#   print(a*b)
+#   return a*b
+
+# cal_prod()
+
+
+
+# def cal_prod(a, b=2):
+#   print(a*b)
+#   return a*b
+
+# cal_prod(1)
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+
+# Recursion
+# When a function calls itself repeatedly.
+
+#prints n to 1 backwards
+# def show(n):
+#   if n == 0:
+#     return
+#   print(n)
+#   show(n-1)
+
+#returns n!
+# def fact(n):
+#   if(n==0 or n==1):
+#     return 1
+#   else:
+#     return n*fact(n-1)
