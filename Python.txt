@@ -1,0 +1,9 @@
+Q1. What is Python language?
+Ans. Python is a high-level programming language known for its simplicity and readability.
+Python is interpreted, not compiled
+
+It supports multiple programming paradigms like procedural, object-oriented, and functional programming
+
+Python has a large standard library and a thriving community for support
+
+Example: print('Hello, World!') is a simple Python program to display text

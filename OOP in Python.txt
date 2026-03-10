@@ -1,0 +1,141 @@
+OOP in Python
+To map with real world scenarios, we started using objects in code.
+This is called object oriented programming.
+
+
+Class & Object in Python
+Class is a blueprint for creating objects.
+
+#creating class
+class Student:
+  name = "Karan Kumar"
+
+#creating object (instance)
+s1 = Student()
+print(s1.name)
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+Class & Instance Attributes
+Class.attr
+obj.attr
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+__init__ Function
+Constructor
+All classes have a function called __init__(), which is always executed when the object is being initiated.
+
+#creating class
+class Student:
+  def __init__(self, fullname):
+    self.name = fullname
+
+#creating object
+s1 = Student("karan")
+print(s1.name)
+
+
+*The self parameter is a reference to the current instance of the class, and is used to access variables that belongs to the class.
+
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+Methods
+Methods are functions that belong to objetcs.
+
+# creating class
+class Student:
+  def __init__(self, fullname):
+    self.name = fullname
+
+  def hello(self):
+    print("hello", self.name)
+
+
+# creating object
+s1 = Student("karan")
+s1.hello()
+
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+Static Methods
+Methods that don't use the self parameter (work at class level)
+
+class Student:
+  @staticmethod #decorator
+  def college():
+    print("ABC College")
+
+
+*Decorators allow us to wrap another function in order to extend the behavior of the wrapped function, without permanently modifying it.
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+Important
+Abstraction
+Hiding the implementation details of a class and only showing the essential features to the user.
+
+Encapsulation
+Wrapping data and functions into a single unit (object).
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+del Keyword
+Used to delete object properties or object itself.
+
+del s1.name
+del s1
+# ----------------------------------------------------------------------------------------------------------------------------------------
+
+Private(like) attributes & methods
+Conceptual Implementations in Python
+Private attributes & methods are meant to be used only within the class and are not accessible from outside the class.
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+
+Inheritance
+When one class(child/derived) derives the properties & methods of another class(parent/base).
+
+class Car:
+  ...
+
+class ToyotaCar(Car):
+  ...
+
+Types of Inheritance
+1. Single Inheritance
+2. Multi-level Inheritance
+3. Multiple Inheritance
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+
+Super method
+super() method is used to access methods of the parent class.
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+
+class method
+A class method is bound to the class & receives the class as an implicit first argument.
+
+Note - static method can't access or modify class state & generally for utility.
+
+class Student:
+  @classmethod # decorator
+  def college(cls):
+    pass
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+Property
+We use @property decorator on any method in the class to use the method as a property
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+
+@getter & @setter decorators
+
+# ----------------------------------------------------------------------------------------------------------------------------------------
+
+Polymorphism: Operator Overloading
+When the same operator is allowed to have different meaning according to the context.
+
+Operators & Dunder functions
+a+b #addition			a.__add__(b)
+a-b #subtraction		a.__sub__(b)
+a*b #multiplication		a.__mul__(b)
+a/b #division			a.__truediv__(b)
+a%b #addition			a.__mod__(b)
